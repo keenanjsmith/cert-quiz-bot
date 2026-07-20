@@ -1,0 +1,226 @@
+[
+  {
+    "id": "os-ntfs",
+    "domain": "Operating Systems",
+    "question": "Which file system is native to Windows and supports file-level permissions, encryption, and journaling?",
+    "options": { "A": "NTFS", "B": "FAT32", "C": "exFAT", "D": "ext4" },
+    "answer": "A",
+    "explanation": "NTFS supports permissions, EFS encryption, compression, and journaling. FAT32 and exFAT have no permission model; ext4 is a Linux filesystem."
+  },
+  {
+    "id": "os-gpt-mbr",
+    "domain": "Operating Systems",
+    "question": "You're installing Windows on a new 4 TB drive and need the entire capacity usable as a single volume with UEFI boot. Which partition style is required?",
+    "options": { "A": "GPT", "B": "MBR", "C": "FAT32", "D": "exFAT" },
+    "answer": "A",
+    "explanation": "GPT supports volumes larger than 2 TB and is required for UEFI boot. MBR caps at 2 TB and only 4 primary partitions."
+  },
+  {
+    "id": "os-sfc",
+    "domain": "Operating Systems",
+    "question": "A Windows PC is behaving erratically and you suspect corrupted system files. Which command scans and repairs protected system files?",
+    "options": { "A": "chkdsk /f", "B": "sfc /scannow", "C": "diskpart", "D": "gpupdate /force" },
+    "answer": "B",
+    "explanation": "sfc /scannow (System File Checker) verifies and repairs protected system files. chkdsk targets disk errors, diskpart manages partitions, gpupdate refreshes policy."
+  },
+  {
+    "id": "os-timemachine",
+    "domain": "Operating Systems",
+    "question": "Which built-in macOS utility provides automatic scheduled backups to an external drive?",
+    "options": { "A": "File History", "B": "Time Machine", "C": "Disk Utility", "D": "FileVault" },
+    "answer": "B",
+    "explanation": "Time Machine is macOS's backup tool. File History is the Windows equivalent, Disk Utility manages disks, FileVault is macOS full-disk encryption."
+  },
+  {
+    "id": "os-chmod",
+    "domain": "Operating Systems",
+    "question": "On a Linux system, which command changes the read/write/execute permissions of a file?",
+    "options": { "A": "chown", "B": "chmod", "C": "chgrp", "D": "ls -l" },
+    "answer": "B",
+    "explanation": "chmod changes permission bits. chown changes ownership, chgrp changes group, and ls -l only lists permissions."
+  },
+  {
+    "id": "os-rdp-pro",
+    "domain": "Operating Systems",
+    "question": "A user running Windows 11 Home wants their PC to act as the host for an incoming Remote Desktop (RDP) connection. What must change?",
+    "options": { "A": "Enable RDP in Settings", "B": "Upgrade to Windows 11 Pro", "C": "Open only port 3389", "D": "Join a domain" },
+    "answer": "B",
+    "explanation": "Windows Home can act as an RDP client but cannot host incoming sessions — hosting requires Pro or higher. Opening the port alone does nothing on Home."
+  },
+  {
+    "id": "os-robocopy",
+    "domain": "Operating Systems",
+    "question": "You need to mirror an entire directory tree, including subfolders, to a backup location from the command line. Which tool is best suited?",
+    "options": { "A": "copy", "B": "robocopy", "C": "md", "D": "dir" },
+    "answer": "B",
+    "explanation": "robocopy (Robust File Copy) mirrors directory trees including subfolders and handles retries. copy cannot recurse into subfolders."
+  },
+  {
+    "id": "os-apfs",
+    "domain": "Operating Systems",
+    "question": "What is the default file system on modern versions of macOS?",
+    "options": { "A": "APFS", "B": "HFS+", "C": "NTFS", "D": "ext4" },
+    "answer": "A",
+    "explanation": "APFS (Apple File System) is the default on modern macOS, optimized for SSDs. HFS+ was its predecessor."
+  },
+  {
+    "id": "sec-mfa",
+    "domain": "Security",
+    "question": "Which of the following is a valid example of multifactor authentication?",
+    "options": { "A": "A password and a PIN", "B": "A password and a fingerprint scan", "C": "Two different passwords", "D": "A username and a password" },
+    "answer": "B",
+    "explanation": "MFA combines factors of different types. A password (something you know) plus a fingerprint (something you are) qualifies. A password and a PIN are both 'something you know.'"
+  },
+  {
+    "id": "sec-ransomware",
+    "domain": "Security",
+    "question": "A user reports their files now have strange extensions and a message demands cryptocurrency payment to unlock them. What type of malware is this?",
+    "options": { "A": "Spyware", "B": "Ransomware", "C": "Rootkit", "D": "Keylogger" },
+    "answer": "B",
+    "explanation": "Ransomware encrypts files and demands payment for the key. Spyware collects data quietly, a keylogger records keystrokes, a rootkit hides privileged access."
+  },
+  {
+    "id": "sec-vishing",
+    "domain": "Security",
+    "question": "An employee receives a phone call from someone claiming to be IT support, urgently requesting their login password. Which social engineering attack is this?",
+    "options": { "A": "Phishing", "B": "Vishing", "C": "Shoulder surfing", "D": "Tailgating" },
+    "answer": "B",
+    "explanation": "Vishing is voice phishing — social engineering over a phone call. Phishing is typically email, shoulder surfing is watching someone, tailgating is following through a door."
+  },
+  {
+    "id": "sec-bitlocker",
+    "domain": "Security",
+    "question": "A company wants to encrypt the entire drive of a Windows laptop, including the OS, so data is protected if the laptop is stolen. Which tool fits?",
+    "options": { "A": "EFS", "B": "BitLocker", "C": "Windows Defender", "D": "UAC" },
+    "answer": "B",
+    "explanation": "BitLocker provides full-disk encryption including the OS volume. EFS encrypts individual files/folders, not the whole disk."
+  },
+  {
+    "id": "sec-least-privilege",
+    "domain": "Security",
+    "question": "Users should be granted only the access needed to perform their job and nothing more. Which principle does this describe?",
+    "options": { "A": "Zero Trust", "B": "Principle of least privilege", "C": "Defense in depth", "D": "Implicit deny" },
+    "answer": "B",
+    "explanation": "Least privilege limits each account to the minimum access required, reducing damage from compromise or mistakes."
+  },
+  {
+    "id": "sec-wpa3",
+    "domain": "Security",
+    "question": "Which wireless security protocol offers the strongest encryption currently available on consumer routers?",
+    "options": { "A": "WEP", "B": "WPA2 with TKIP", "C": "WPA3", "D": "Open with MAC filtering" },
+    "answer": "C",
+    "explanation": "WPA3 is the current strongest standard. WEP is broken, TKIP is deprecated, and MAC filtering is trivially bypassed and isn't encryption."
+  },
+  {
+    "id": "sec-quarantine",
+    "domain": "Security",
+    "question": "Following CompTIA's best-practice malware removal procedure, what should you do immediately after investigating and verifying malware symptoms?",
+    "options": { "A": "Educate the end user", "B": "Quarantine the infected system", "C": "Reimage the drive", "D": "Enable System Restore" },
+    "answer": "B",
+    "explanation": "The order is: investigate/verify, then quarantine to stop spread, then disable System Restore (Windows), then remediate. Educating the user comes last."
+  },
+  {
+    "id": "sec-tailgating",
+    "domain": "Security",
+    "question": "An unauthorized person follows closely behind an employee to slip through a badge-secured door before it closes. What is this called?",
+    "options": { "A": "Impersonation", "B": "Tailgating", "C": "Dumpster diving", "D": "Evil twin" },
+    "answer": "B",
+    "explanation": "Tailgating is physically following an authorized person through a secure entry. An access control vestibule (mantrap) helps prevent it."
+  },
+  {
+    "id": "sts-driver-bsod",
+    "domain": "Software Troubleshooting",
+    "question": "A Windows workstation began showing frequent blue screens (BSOD) immediately after a graphics driver update. What is the best first step?",
+    "options": { "A": "Reinstall Windows", "B": "Roll back the graphics driver", "C": "Replace the GPU", "D": "Run Disk Cleanup" },
+    "answer": "B",
+    "explanation": "A BSOD starting right after a driver update points to the driver. Roll it back first before drastic steps like reinstalling or replacing hardware."
+  },
+  {
+    "id": "sts-startup",
+    "domain": "Software Troubleshooting",
+    "question": "A user complains their PC takes several minutes to become usable after login because many programs launch at boot. Where do you disable these?",
+    "options": { "A": "Device Manager", "B": "The Startup tab in Task Manager", "C": "Disk Management", "D": "Registry Editor" },
+    "answer": "B",
+    "explanation": "Task Manager's Startup tab disables programs that launch at boot, speeding up login. msconfig historically handled this too."
+  },
+  {
+    "id": "sts-browser-hijack",
+    "domain": "Software Troubleshooting",
+    "question": "A user's browser constantly redirects to unfamiliar sites and shows frequent pop-ups. Which is the most likely cause and appropriate response?",
+    "options": { "A": "Failing hard drive; replace it", "B": "Malware/PUP; run anti-malware and remove suspicious extensions", "C": "Weak Wi-Fi; move closer to the router", "D": "Outdated OS; reinstall Windows" },
+    "answer": "B",
+    "explanation": "Redirects and pop-ups are classic browser-hijack symptoms from malware or a potentially unwanted program. Scan with anti-malware and remove rogue extensions."
+  },
+  {
+    "id": "sts-no-os",
+    "domain": "Software Troubleshooting",
+    "question": "After cloning a drive, a PC displays 'Operating system not found' on boot. What should you check first?",
+    "options": { "A": "The RAM seating", "B": "The BIOS/UEFI boot order and boot device", "C": "The power supply wattage", "D": "The monitor cable" },
+    "answer": "B",
+    "explanation": "'OS not found' usually means firmware isn't pointing at the correct bootable drive. Check boot order/boot device priority in BIOS/UEFI first."
+  },
+  {
+    "id": "sts-mobile-storage",
+    "domain": "Software Troubleshooting",
+    "question": "A user cannot install app updates on their phone and sees an 'insufficient storage' message. What is the best first step?",
+    "options": { "A": "Factory reset the device", "B": "Free up storage by removing unused apps, media, or cache", "C": "Replace the battery", "D": "Disable Wi-Fi" },
+    "answer": "B",
+    "explanation": "Insufficient storage blocks updates. Clearing space by removing unused apps/media or cache resolves it without a drastic reset."
+  },
+  {
+    "id": "sts-mobile-malware",
+    "domain": "Software Troubleshooting",
+    "question": "A phone shows rapid battery drain, unusually high data usage, and a flood of pop-up ads. What is the most likely cause?",
+    "options": { "A": "A failing screen", "B": "A malicious or compromised app", "C": "A weak cellular signal", "D": "An outdated wallpaper" },
+    "answer": "B",
+    "explanation": "Battery drain plus high data use plus aggressive ads together suggest a malicious app. Uninstall recently added/untrusted apps and scan the device."
+  },
+  {
+    "id": "ops-esd",
+    "domain": "Operational Procedures",
+    "question": "Which tool best protects components from electrostatic discharge while you work inside a system?",
+    "options": { "A": "A multimeter", "B": "An anti-static (ESD) wrist strap", "C": "A power supply tester", "D": "A cable tester" },
+    "answer": "B",
+    "explanation": "An ESD wrist strap safely equalizes your charge with the equipment, preventing static damage to components."
+  },
+  {
+    "id": "ops-rollback",
+    "domain": "Operational Procedures",
+    "question": "In change management, which document describes how to return systems to their previous state if a change fails?",
+    "options": { "A": "Scope statement", "B": "Rollback plan", "C": "Acceptable use policy", "D": "Risk analysis" },
+    "answer": "B",
+    "explanation": "The rollback (backout) plan defines how to reverse a failed change, restoring the prior working state."
+  },
+  {
+    "id": "ops-321",
+    "domain": "Operational Procedures",
+    "question": "The 3-2-1 backup rule recommends keeping your data how?",
+    "options": { "A": "3 copies, on 2 media types, with 1 offsite", "B": "3 copies all on one drive", "C": "2 copies with 1 in the cloud only", "D": "1 copy backed up 3 times" },
+    "answer": "A",
+    "explanation": "3-2-1 means three total copies, on two different media types, with at least one stored offsite."
+  },
+  {
+    "id": "ops-ps1",
+    "domain": "Operational Procedures",
+    "question": "A file with a .ps1 extension is a script written for which environment?",
+    "options": { "A": "Linux Bash", "B": "Windows PowerShell", "C": "Python", "D": "Windows batch (cmd)" },
+    "answer": "B",
+    "explanation": ".ps1 is a PowerShell script. .sh is Bash, .py is Python, and .bat is a legacy Windows batch file."
+  },
+  {
+    "id": "ops-chain-custody",
+    "domain": "Operational Procedures",
+    "question": "While servicing a PC, a technician discovers illegal content. To preserve evidence integrity for a potential investigation, what must be maintained?",
+    "options": { "A": "An acceptable use policy", "B": "Chain of custody", "C": "A service-level agreement", "D": "A rollback plan" },
+    "answer": "B",
+    "explanation": "Chain of custody documents who handled evidence and when, preserving its integrity and admissibility. It is part of incident-response first response."
+  },
+  {
+    "id": "ops-ups",
+    "domain": "Operational Procedures",
+    "question": "Which device provides battery backup that keeps a computer running long enough for a safe shutdown during a power outage?",
+    "options": { "A": "Surge suppressor", "B": "Uninterruptible power supply (UPS)", "C": "Power strip", "D": "Line splitter" },
+    "answer": "B",
+    "explanation": "A UPS supplies battery power during outages so systems can shut down safely. A surge suppressor only blocks voltage spikes — no battery."
+  }
+]
